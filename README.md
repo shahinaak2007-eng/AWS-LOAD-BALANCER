@@ -1,7 +1,7 @@
 # AWS-LOAD-BALANCER
 # EX 5 AWS LOAD BALANCER
-# REG NUMBER: 212225220002
-# NAME:Abinaya A P
+# REG NUMBER: 212225040396
+# NAME:shahina.A
 ## AIM
 To use Elastic Load Balancing (ELB) and Auto Scaling services to load balance and automatically scale an AWS infrastructure.
 
@@ -26,20 +26,20 @@ Select Web Server 1 (the original instance used to create the AMI) and terminate
 
 ## OUTPUT
 
-<img width="1920" height="1080" alt="Screenshot (229)" src="https://github.com/user-attachments/assets/70eb7762-eb55-4a59-8ea1-005ce77c15bc" />
-<img width="1920" height="1080" alt="Screenshot (230)" src="https://github.com/user-attachments/assets/b8ecd224-a1a6-478c-b232-6e9a8fc84e89" />
-<img width="1920" height="1080" alt="Screenshot (232)" src="https://github.com/user-attachments/assets/f2f3ef54-50c3-4576-947a-818c47e15d11" />
-<img width="1920" height="1080" alt="Screenshot (236)" src="https://github.com/user-attachments/assets/ea080cec-2aa2-4596-bb2e-01d9f4fad9c7" />
-<img width="1920" height="1080" alt="Screenshot (237)" src="https://github.com/user-attachments/assets/e7a1fb8f-bb34-4657-8243-ae19eaa055ff" />
-<img width="1920" height="1080" alt="Screenshot (238)" src="https://github.com/user-attachments/assets/edcea778-b696-4681-90d3-aa09fcb79afc" />
-<img width="1920" height="1080" alt="Screenshot (239)" src="https://github.com/user-attachments/assets/aac50b7d-1f90-444b-8e2b-683b73a12236" />
-<img width="1920" height="1080" alt="Screenshot (240)" src="https://github.com/user-attachments/assets/b7e9bb54-7a30-48a7-a2e4-35025f40e455" />
-<img width="1920" height="1080" alt="Screenshot (243)" src="https://github.com/user-attachments/assets/da5aaebb-e5f0-4f35-9a6e-c9bb63d02524" />
-<img width="1920" height="1080" alt="Screenshot (244)" src="https://github.com/user-attachments/assets/860c60f8-8119-43f9-be28-3aae17f39602" />
-<img width="1920" height="1080" alt="Screenshot (245)" src="https://github.com/user-attachments/assets/5ec0d01a-416f-4afd-bf10-4b620806d67e" />
-<img width="1920" height="1080" alt="Screenshot (247)" src="https://github.com/user-attachments/assets/d429953c-1305-4d18-9e70-1d665855e771" />
+<img width="1033" height="513" alt="image" src="https://github.com/user-attachments/assets/2a4a331d-d66d-4cca-8889-30994638ce84" />
 
+<img width="1017" height="450" alt="image" src="https://github.com/user-attachments/assets/6eccce4c-12b7-42b6-815e-55cd667fe21d" />
+<img width="1041" height="518" alt="image" src="https://github.com/user-attachments/assets/85892f7d-8c22-4447-ab52-8f5f23fd9a32" />
 
+<img width="1032" height="526" alt="image" src="https://github.com/user-attachments/assets/8e4306fc-dfab-4be7-a23f-afcb0b951a45" />
+<img width="1037" height="512" alt="image" src="https://github.com/user-attachments/assets/bdc18309-ffa2-4853-8f52-6b6558b677b8" />
+
+<img width="1036" height="492" alt="image" src="https://github.com/user-attachments/assets/84ea53bf-f8b6-4f4b-9dd5-af2a7d5f0bea" />
+
+<img width="1038" height="508" alt="image" src="https://github.com/user-attachments/assets/1608c40b-0097-4db7-a237-19424e25a1f5" />
+
+<img width="1037" height="526" alt="image" src="https://github.com/user-attachments/assets/650cd2dc-47e8-45c9-a541-efa91dfa2576" />
+<img width="1032" height="442" alt="image" src="https://github.com/user-attachments/assets/a662d378-2b3a-4eec-9bd4-eb35b5da6c03" />
 
 
 ## RESULT
